@@ -1,1 +1,1 @@
-- Version Bump for Gotify 3.1.0
+- Version Bump for Gotify 3.2.0

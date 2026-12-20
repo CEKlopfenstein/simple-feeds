@@ -1,3 +1,6 @@
+## 2026.12.20
+- Version Bump for Gotify 3.2.0
+
 ## 2026.09.02
 - Version Bump for Gotify 3.1.0
 
